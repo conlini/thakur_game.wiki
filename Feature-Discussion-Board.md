@@ -8,4 +8,6 @@ First set of queries:
 
 Ok why no rule to kill the Ts, if they come next to each other the WHOLE world ends? How about this:
 
+When two T are next to each other they merge into one T
 The end of the world is when no more Ts & Ms left...
+So you have two parameters in equation one that expands the world and another that contracts it.
