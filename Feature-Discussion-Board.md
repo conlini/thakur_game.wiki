@@ -5,3 +5,7 @@ First set of queries:
 >[Conlini] - So basically they are blank.. you move on them.. I havent added the element of population growth.. but that looks like a nice idea
 
 > [Conlini] - now has birth and death. Readme updated
+
+Ok why no rule to kill the Ts, if they come next to each other the WHOLE world ends? How about this:
+
+The end of the world is when no more Ts & Ms left...
