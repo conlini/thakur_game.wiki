@@ -11,3 +11,4 @@ Ok why no rule to kill the Ts, if they come next to each other the WHOLE world e
 When two T are next to each other they merge into one T
 The end of the world is when no more Ts & Ms left...
 So you have two parameters in equation one that expands the world and another that contracts it.
+>[Conlini] Cuz the game is to ensure that your T's algo is always attempting to move away from each other and living in a world of infinite isolation :)
